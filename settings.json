@@ -1,1 +1,1 @@
-{"recognitionsPerDay": 5, "freeRecognitionsPerDay": 1, "freeRecognitionsFirstDay": 3}
+{"recognitionsPerDay": 5, "freeRecognitionsPerDay": 1, "freeRecognitionsFirstDay": 3, "relay": "https://lilgarden-relay.debugz.workers.dev", "identifyViaRelay": false}

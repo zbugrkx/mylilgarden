@@ -20,7 +20,8 @@ It has no accounts, no ads, no analytics and no tracking. We don't run any serve
   to identify a plant is sent to the <strong>Pl@ntNet</strong> recognition service (my-api.plantnet.org), run by French
   public research institutes, which answers with the plant's name. The photo is sent without its location.
   Pl@ntNet's terms apply. You can say no and type the plant's name instead, and change your mind in
-  Settings → Privacy.</li>
+  Settings → Privacy. The photo may pass through our own small server (run on <strong>Cloudflare</strong>), which only
+  adds our Pl@ntNet access key and passes it on: it doesn't keep the photo.</li>
 <li><strong>Plant chat (optional, uses AI)</strong> — on iPhones with Apple Intelligence, answers are made on the
   iPhone itself and nothing is sent. Otherwise, only if you add your own key (Google Gemini, OpenAI,
   Anthropic or xAI) and say yes in the app, your questions, the plant's name and its care details are
@@ -38,6 +39,12 @@ It has no accounts, no ads, no analytics and no tracking. We don't run any serve
   support site, hosted by <strong>GitHub Pages</strong>; GitHub may log the request's IP address.</li>
 <li><strong>On your iPhone only</strong> — the number of photo identifications used today is kept in your iPhone's keychain (just the
   date and a number), so it isn't reset by reinstalling the app. It never leaves the iPhone.</li>
+<li><strong>Feedback you send</strong> — only when you tap Send in Settings → Report a problem or share an idea: your message,
+  the screenshots you chose and, if you leave it ticked, technical details (app version, iPhone model, iOS version,
+  the app's last few notes to itself) go through our small server (run on <strong>Cloudflare</strong>) to a <strong>private</strong> list of
+  issues on <strong>GitHub</strong> that only the app's developer can read. No name, email or account is sent. To prove the
+  message comes from the real app, your iPhone sends a one-time <strong>Apple DeviceCheck</strong> token, which only Apple can
+  read and which says nothing about you. Ask us to delete a message any time (see Contact).</li>
 <li><strong>iCloud</strong> — the automatic backup goes to <em>your</em> iCloud Drive. If you share a garden, its plants,
   photos and care dates are stored in <em>your</em> iCloud and seen only by the people you invite. Apple's
   iCloud terms apply; we can't see any of it.</li>
@@ -61,7 +68,8 @@ pas de publicité, pas de statistiques, pas de pistage. Aucun serveur à nous ne
   photo prise pour reconnaître une plante est envoyée au service <strong>Pl@ntNet</strong> (my-api.plantnet.org),
   géré par des instituts publics de recherche français, qui renvoie son nom. La photo est envoyée sans
   sa position. Les conditions de Pl@ntNet s'appliquent. Vous pouvez refuser et taper le nom de la plante,
-  et changer d'avis dans Réglages → Confidentialité.</li>
+  et changer d'avis dans Réglages → Confidentialité. La photo peut passer par notre propre petit serveur
+  (hébergé chez <strong>Cloudflare</strong>), qui y ajoute seulement notre clé d'accès Pl@ntNet et la transmet : il ne la garde pas.</li>
 <li><strong>Discussion (facultative, utilise l'IA)</strong> — sur les iPhone avec Apple Intelligence, les réponses sont
   faites sur l'iPhone et rien n'est envoyé. Sinon, seulement si vous ajoutez votre propre clé (Google
   Gemini, OpenAI, Anthropic ou xAI) et donnez votre accord dans l'app, vos questions, le nom de la plante
@@ -80,6 +88,13 @@ pas de publicité, pas de statistiques, pas de pistage. Aucun serveur à nous ne
   sur notre site d'assistance, hébergé par <strong>GitHub Pages</strong> ; GitHub peut journaliser l'adresse IP de la demande.</li>
 <li><strong>Seulement sur votre iPhone</strong> — le nombre de reconnaissances par photo utilisées aujourd'hui est gardé dans le trousseau
   de votre iPhone (juste la date et un nombre), pour ne pas repartir de zéro en réinstallant l'app. Il ne quitte jamais l'iPhone.</li>
+<li><strong>Vos retours</strong> — seulement quand vous touchez Envoyer dans Réglages → Signaler un problème ou partager une idée :
+  votre message, les captures d'écran choisies et, si la case reste cochée, des détails techniques (version de l'app,
+  modèle d'iPhone, version d'iOS, les dernières notes de l'app) passent par notre petit serveur (hébergé chez
+  <strong>Cloudflare</strong>) vers une liste <strong>privée</strong> de tickets sur <strong>GitHub</strong> que seul le développeur de l'app peut lire.
+  Aucun nom, e-mail ni compte n'est envoyé. Pour prouver que le message vient bien de l'app, votre iPhone envoie un
+  jeton <strong>Apple DeviceCheck</strong> à usage unique, que seul Apple peut lire et qui ne dit rien de vous. Demandez-nous de
+  supprimer un message quand vous voulez (voir Contact).</li>
 <li><strong>iCloud</strong> — la sauvegarde automatique va dans <em>votre</em> iCloud Drive. Si vous partagez un jardin, ses
   plantes, photos et arrosages sont dans <em>votre</em> iCloud et visibles seulement par les personnes
   invitées. Les conditions d'iCloud d'Apple s'appliquent ; nous n'y avons pas accès.</li>
