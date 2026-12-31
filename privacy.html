@@ -12,25 +12,32 @@ nav a{margin-right:14px}
 <nav><a href="index.html">Home</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a></nav>
 <div class="card"><h1>My Lil’Garden — Privacy policy</h1>
 <p><em>Last updated: December 2026</em></p>
-<p>My Lil’Garden (“Mon Petit Jardin” in French) is made by an individual developer for family and friends.
-It has no accounts, no ads, no analytics and no tracking. We don't keep your data on any server: our small server only passes a photo on to be identified, or a message you chose to send, and stores nothing.</p>
+<p>My Lil’Garden (“Mon Petit Jardin” in French) is made by an individual developer.
+It has no accounts, no ads, no analytics and no tracking. We don't keep your data on any server: our small server only passes a photo on to be identified, or a message you chose to send. All it keeps, for one day at most, is a scrambled count of the requests from each internet connection, so that nobody can use it up for everyone else. Nothing is ever sold, or shared with anyone but the services named below and the people you invite yourself.</p>
 <h2>What leaves your iPhone, and why</h2>
 <ul>
 <li><strong>Plant photos (plant recognition, uses AI)</strong> — only after you say yes in the app, the photo you take
   to identify a plant is sent to the <strong>Pl@ntNet</strong> recognition service (my-api.plantnet.org), run by French
-  public research institutes, which answers with the plant's name. The photo is sent without its location.
+  public research institutes, which answers with the plant's name and example photos. The photo is sent without its location.
   Pl@ntNet's terms apply. You can say no and type the plant's name instead, and change your mind in
-  Settings → Privacy. The photo may pass through our own small server (run on <strong>Cloudflare</strong>), which only
-  adds our Pl@ntNet access key and passes it on: it doesn't keep the photo.</li>
+  Settings → Privacy. The photo passes through our own small server (run on <strong>Cloudflare</strong>), which only
+  adds our Pl@ntNet access key and passes it on: it doesn't keep the photo. To prove the photo comes from the real app, your iPhone
+  sends a one-time <strong>Apple DeviceCheck</strong> token with it, which only Apple can read and which says nothing about you.</li>
 <li><strong>Plant chat (optional, uses AI)</strong> — on iPhones with Apple Intelligence, answers are made on the
   iPhone itself and nothing is sent. Otherwise, only if you add your own key (Google Gemini, OpenAI,
   Anthropic or xAI) and say yes in the app, your questions, the plant's name and its care details are
   sent to that service, under your own account and its terms. You can turn this off in Settings → Privacy.</li>
-<li><strong>Weather</strong> — the place you choose (or your approximate location, if you allow it) is sent to
+<li><strong>Asking in another app (optional)</strong> — the ChatGPT, Claude, Gemini and Grok buttons open that service with your question and the
+  plant's details (name, place, care), only after you say yes, under your own account and its terms. The question is also copied, so
+  you can paste it; the copy is gone after ten minutes. You can change your mind in Settings → Privacy.</li>
+<li><strong>Weather</strong> — your approximate location, if you allow it, is sent to
   <strong>Apple Weather</strong>, or when it isn't available to the <strong>US National Weather Service</strong> (United States only)
   or <strong>MET Norway</strong>, to get the weather. The place is kept on your iPhone (and in your own backup) so the app doesn't have to
   ask again; we never receive it. (MET Norway keeps the request's IP address
   and coordinates in its own logs, in Norway.)</li>
+<li><strong>Shops near you (optional)</strong> — only when you tap "Show shops near me" to find where to buy a plant: your location is sent to
+  <strong>Apple Maps</strong> for that search, and isn't kept. "Search on the web" opens <strong>Google</strong> in your browser with the plant's name; the app
+  doesn't add your location to it.</li>
 <li><strong>Purchases</strong> — the full version is bought through <strong>Apple</strong>; the app only learns whether it is
   unlocked on this Apple Account. We never see payment details.</li>
 <li><strong>Plant descriptions and example photos</strong> — the app asks <strong>Wikipedia</strong>, <strong>Wikidata</strong> and <strong>Wikimedia Commons</strong> for a short
@@ -48,40 +55,57 @@ It has no accounts, no ads, no analytics and no tracking. We don't keep your dat
   read and which says nothing about you. Ask us to delete a message any time (see Contact).</li>
 <li><strong>iCloud</strong> — the automatic backup goes to <em>your</em> iCloud Drive, and your plants, photos and care dates are
   also kept in the private part of <em>your</em> iCloud, ready in case you share your garden. Only the people you
-  invite can then see them. Apple's
-  iCloud terms apply; we can't see any of it.</li>
+  invite can then see them, with your garden as it is decorated, your first name, your gardener's look and the
+  note you may leave for a helper (every person you invite can read the notes, so keep door codes out of them).
+  Someone you ask to care for your plants sends you, the same way, what they did and when, and the photos and
+  words they choose to send; it is cleared after four months. When
+  someone you only let look comes by, their iPhone leaves a small locked note in the app's shared iCloud space, with
+  their first name, their gardener's look and the time: only the people of that garden have the key, and it is
+  replaced at each visit. You can end an invitation at any time. Apple's iCloud terms apply; we can't read any of it.</li>
 </ul>
 <h2>What stays on your iPhone</h2>
 <p>Your plants, photos, growth journal, care history, reminders, games, seeds, gardener and decorations.
 The light meter reads the camera's brightness on the iPhone only: no picture is taken or sent. The
 plant-sitter checklist is only shared if you send it yourself. Widgets read the same data on the iPhone.
 Deleting the app deletes all this from the iPhone (your iCloud backup stays until you remove it in the
-iPhone's Settings → your name → iCloud).</p>
+iPhone's Settings → your name → iCloud). A few things stay in the iPhone's keychain, so that they are still there if you install the
+app again: the number of photo identifications used today, a random number that tells this iPhone from your others when a garden is shared,
+and the AI key, if you added one. To erase the key, tap "Remove this key" in
+the app's settings before you delete it.</p>
 <h2>Children</h2>
 <p>The app doesn't collect personal information from anyone, including children.</p>
 <h2>Contact</h2>
 <p>Questions or problems: https://zbugrkx.github.io/mylilgarden/support.html</p></div><div class="card" lang="fr"><h1>Mon Petit Jardin — Politique de confidentialité</h1>
 <p><em>Mise à jour : décembre 2026</em></p>
-<p>Mon Petit Jardin est réalisé par un développeur indépendant pour sa famille et ses amis. Pas de compte,
-pas de publicité, pas de statistiques, pas de pistage. Aucun serveur ne garde vos données : notre petit serveur ne fait que transmettre une photo à identifier, ou un message que vous avez choisi d'envoyer, sans rien stocker.</p>
+<p>Mon Petit Jardin est réalisé par un développeur indépendant. Pas de compte,
+pas de publicité, pas de statistiques, pas de pistage. Aucun serveur ne garde vos données : notre petit serveur ne fait que transmettre une photo à identifier, ou un message que vous avez choisi d'envoyer. Il ne garde, un jour au plus, qu'un décompte brouillé des demandes venues de chaque connexion internet, pour que personne ne puisse l'épuiser au détriment des autres. Rien n'est jamais vendu, ni partagé avec d'autres que les services nommés ci-dessous et les personnes que vous invitez vous-même.</p>
 <h2>Ce qui quitte votre iPhone, et pourquoi</h2>
 <ul>
 <li><strong>Photos de plantes (reconnaissance, utilise l'IA)</strong> — seulement après votre accord dans l'app, la
   photo prise pour reconnaître une plante est envoyée au service <strong>Pl@ntNet</strong> (my-api.plantnet.org),
-  géré par des instituts publics de recherche français, qui renvoie son nom. La photo est envoyée sans
+  géré par des instituts publics de recherche français, qui renvoie son nom et des photos d'exemple. La photo est envoyée sans
   sa position. Les conditions de Pl@ntNet s'appliquent. Vous pouvez refuser et taper le nom de la plante,
-  et changer d'avis dans Réglages → Confidentialité. La photo peut passer par notre propre petit serveur
-  (hébergé chez <strong>Cloudflare</strong>), qui y ajoute seulement notre clé d'accès Pl@ntNet et la transmet : il ne la garde pas.</li>
+  et changer d'avis dans Réglages → Confidentialité. La photo passe par notre propre petit serveur
+  (hébergé chez <strong>Cloudflare</strong>), qui y ajoute seulement notre clé d'accès Pl@ntNet et la transmet : il ne la garde pas.
+  Pour prouver que la photo vient bien de l'app, votre iPhone envoie avec elle un jeton <strong>Apple DeviceCheck</strong> à usage unique, que seul
+  Apple peut lire et qui ne dit rien de vous.</li>
 <li><strong>Discussion (facultative, utilise l'IA)</strong> — sur les iPhone avec Apple Intelligence, les réponses sont
   faites sur l'iPhone et rien n'est envoyé. Sinon, seulement si vous ajoutez votre propre clé (Google
   Gemini, OpenAI, Anthropic ou xAI) et donnez votre accord dans l'app, vos questions, le nom de la plante
   et ses besoins sont envoyés à ce service, sous votre propre compte et selon ses conditions. Vous pouvez
   l'arrêter dans Réglages → Confidentialité.</li>
-<li><strong>Météo</strong> — le lieu choisi (ou votre position approximative, si vous l'autorisez) est envoyé à
+<li><strong>Demander dans une autre app (facultatif)</strong> — les boutons ChatGPT, Claude, Gemini et Grok ouvrent ce service avec votre question et
+  les informations de la plante (nom, emplacement, entretien), seulement après votre accord, sous votre propre compte et selon ses
+  conditions. La question est aussi copiée, pour que vous puissiez la coller ; la copie disparaît au bout de dix minutes. Vous pouvez
+  changer d'avis dans Réglages → Confidentialité.</li>
+<li><strong>Météo</strong> — votre position approximative, si vous l'autorisez, est envoyée à
   <strong>Météo Apple</strong>, ou si elle n'est pas disponible au <strong>service météo national américain</strong>
   (États-Unis seulement) ou à <strong>MET Norway</strong>, pour la météo. Ce lieu reste sur votre iPhone (et dans votre propre sauvegarde) pour ne pas le redemander ;
   nous ne le recevons jamais. (MET Norway garde
   l'adresse IP et les coordonnées de la demande dans ses propres journaux, en Norvège.)</li>
+<li><strong>Magasins près de chez vous (facultatif)</strong> — seulement quand vous touchez « Voir les magasins autour de moi » pour savoir où acheter
+  une plante : votre position est envoyée à <strong>Plans d'Apple</strong> pour cette recherche, et n'est pas gardée. « Chercher sur le web » ouvre
+  <strong>Google</strong> dans votre navigateur avec le nom de la plante ; l'app n'y ajoute pas votre position.</li>
 <li><strong>Achats</strong> — la version complète s'achète auprès d'<strong>Apple</strong> ; l'app sait seulement si elle est débloquée
   sur ce compte Apple. Nous ne voyons jamais les informations de paiement.</li>
 <li><strong>Descriptions et photos d'exemple</strong> — l'app demande à <strong>Wikipédia</strong>, <strong>Wikidata</strong> et <strong>Wikimedia Commons</strong> une courte
@@ -100,14 +124,24 @@ pas de publicité, pas de statistiques, pas de pistage. Aucun serveur ne garde v
   supprimer un message quand vous voulez (voir Contact).</li>
 <li><strong>iCloud</strong> — la sauvegarde automatique va dans <em>votre</em> iCloud Drive, et vos plantes, photos et arrosages
   sont aussi gardés dans la partie privée de <em>votre</em> iCloud, prêts si vous partagez votre jardin. Seules les
-  personnes que vous invitez peuvent alors les voir. Les conditions d'iCloud d'Apple s'appliquent ; nous n'y avons pas accès.</li>
+  personnes que vous invitez peuvent alors les voir, avec votre jardin tel qu'il est décoré, votre prénom, le look de
+  votre jardinier et le mot que vous laissez éventuellement pour une aide (toutes les personnes invitées peuvent lire ces
+  mots : n'y mettez pas de code de porte). La personne qui s'occupe de vos plantes vous envoie, de la même façon, ce
+  qu'elle a fait et quand, ainsi que les photos et les mots qu'elle choisit d'envoyer ; tout est effacé au bout de quatre mois.
+  Quand une personne qui peut seulement regarder passe chez vous, son iPhone laisse un petit mot verrouillé dans l'espace
+  iCloud commun de l'app, avec son prénom, le look de son jardinier et l'heure : seules les personnes de ce jardin en ont
+  la clé, et il est remplacé à chaque visite.
+  Vous pouvez mettre fin à une invitation à tout moment. Les conditions d'iCloud d'Apple s'appliquent ; nous ne pouvons rien en lire.</li>
 </ul>
 <h2>Ce qui reste sur votre iPhone</h2>
 <p>Vos plantes, photos, journal de croissance, historique des soins, rappels, jeux, graines, jardinier et
 décorations. Le luxmètre lit la luminosité de l'appareil photo sur l'iPhone seulement : aucune photo
 n'est prise ni envoyée. La liste pour la personne qui garde les plantes n'est partagée que si vous
 l'envoyez vous-même. Les widgets lisent les mêmes données sur l'iPhone. Supprimer l'app supprime tout cela
-de l'iPhone (la sauvegarde iCloud reste jusqu'à ce que vous la supprimiez dans Réglages → votre nom → iCloud).</p>
+de l'iPhone (la sauvegarde iCloud reste jusqu'à ce que vous la supprimiez dans Réglages → votre nom → iCloud).
+Quelques éléments restent dans le trousseau de l'iPhone, pour être encore là si vous réinstallez l'app : le nombre de reconnaissances par photo
+utilisées aujourd'hui, un numéro au hasard qui distingue cet iPhone de vos autres quand un jardin est partagé, et la clé d'IA, si vous en avez ajouté une. Pour effacer la clé, touchez « Supprimer cette clé » dans les réglages
+de l'app avant de la supprimer.</p>
 <h2>Enfants</h2>
 <p>L'app ne collecte d'informations personnelles sur personne, enfants compris.</p>
 <h2>Contact</h2>
