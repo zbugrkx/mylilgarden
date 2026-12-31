@@ -1,4 +1,4 @@
-# My Lil’Garden — public pages
+# My Lil’ Garden — public pages
 
 Privacy policy and support for the iPhone app.
 
